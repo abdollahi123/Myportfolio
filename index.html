@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F4EFE6">
+  <meta name="description" content="پورتفولیوی شخصی در زمینهٔ گرافیک، تصویرسازی و موشن‌گرافیک.">
+  <title>روایت تصویری | پورتفولیوی شخصی</title>
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="content.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#home">رفتن به محتوای اصلی</a>
+  <header id="site-header">
+    <div class="container header-inner">
+      <button class="nav-toggle icon-button" type="button" aria-label="باز کردن منو" aria-controls="main-nav" aria-expanded="false"><img src="assets/icons/list.svg" alt="" width="26" height="26"></button>
+      <nav id="main-nav" aria-label="منوی اصلی">
+        <a href="#home" data-copy="nav.home" aria-current="location">صفحه اصلی</a>
+        <a href="#about" data-copy="nav.about">درباره من</a>
+        <a href="#works" data-copy="nav.works">نمونه‌کارها</a>
+        <a href="#contact" data-copy="nav.contact">تماس با من</a>
+      </nav>
+      <a class="brand" href="#home" aria-label="صفحه اصلی" dir="ltr"><span data-copy="site.brand">M</span><span class="brand-rule" aria-hidden="true"></span></a>
+    </div>
+  </header>
+  <main>
+    <section class="container hero" id="home" aria-labelledby="hero-heading">
+      <div class="hero-copy">
+        <p class="eyebrow hero-eyebrow" data-copy="hero.eyebrow">روایت تصویری</p>
+        <h1 id="hero-heading" data-copy="hero.title">طراح چندرسانه‌ای</h1>
+        <p class="hero-subtitle" data-copy="hero.subtitle">گرافیک / تصویرسازی / موشن‌گرافیک</p>
+        <p class="hero-description" data-copy="hero.description"></p>
+        <a class="button primary" href="#works"><span data-copy="hero.cta">مشاهدهٔ نمونه‌کارها</span><img src="assets/icons/arrow-down.svg" alt="" width="18" height="18"></a>
+      </div>
+      <div class="hero-art"><img id="hero-image" src="assets/images/hero.webp" width="1536" height="1024" alt="گلدان سفالی و قاب منظره در نور عصر" fetchpriority="high"></div>
+    </section>
+    <section class="section-rule" id="about" aria-labelledby="about-title">
+      <div class="container about">
+        <div class="section-heading"><p class="eyebrow" data-copy="about.eyebrow"></p><h2 id="about-title" data-copy="about.title">درباره من</h2></div>
+        <div class="about-copy">
+          <p data-copy="about.description"></p>
+          <p id="about-more" data-copy="about.more" hidden></p>
+          <button type="button" class="button secondary" id="about-toggle" aria-expanded="false" aria-controls="about-more"><span data-copy="about.openLabel">بیشتر دربارهٔ من</span><img src="assets/icons/arrow-left.svg" alt="" width="18" height="18"></button>
+        </div>
+        <div class="about-images" aria-label="بافت کاغذ، فرم و ابزار کار" dir="ltr">
+          <img src="assets/images/about1.webp" width="512" height="640" alt="بافت پارچه در نور" loading="lazy">
+          <img src="assets/images/about2.webp" width="512" height="640" alt="فرم‌های کاغذی با رنگ‌های طبیعی" loading="lazy">
+          <img src="assets/images/about3.webp" width="512" height="640" alt="قلم‌موها در گلدان سفالی" loading="lazy">
+        </div>
+      </div>
+    </section>
+    <section class="section-rule" id="works" aria-labelledby="works-title">
+      <div class="container works">
+        <div class="works-heading">
+          <div class="section-heading"><p class="eyebrow" data-copy="works.eyebrow"></p><h2 id="works-title" data-copy="works.title">نمونه‌کارها</h2></div>
+          <p class="works-hint" data-copy="works.hint"></p>
+        </div>
+        <div id="work-groups"></div>
+      </div>
+    </section>
+    <section class="section-rule" id="contact" aria-labelledby="contact-title">
+      <div class="container contact">
+        <div class="contact-copy">
+          <div class="section-heading"><p class="eyebrow" data-copy="contact.eyebrow"></p><h2 id="contact-title" data-copy="contact.title">تماس با من</h2></div>
+          <p data-copy="contact.intro"></p>
+          <a id="contact-email" href="mailto:hello@example.com" dir="ltr">hello@example.com</a>
+          <p class="contact-note" data-copy="contact.note"></p>
+        </div>
+        <div class="contact-compose">
+          <form id="contact-form" novalidate>
+            <label class="field"><span data-copy="contact.nameLabel">نام</span><input id="fullname" name="fullname" type="text" autocomplete="name" dir="auto" maxlength="100" required aria-describedby="fullname-error"><span class="field-error" id="fullname-error" data-error="fullname" aria-live="polite"></span></label>
+            <label class="field"><span data-copy="contact.emailLabel">ایمیل</span><input id="email" name="email" type="email" autocomplete="email" dir="ltr" maxlength="150" required aria-describedby="email-error"><span class="field-error" id="email-error" data-error="email" aria-live="polite"></span></label>
+            <label class="field field-wide"><span data-copy="contact.messageLabel">پیام</span><textarea id="message" name="message" rows="3" maxlength="3000" required aria-describedby="message-error"></textarea><span class="field-error" id="message-error" data-error="message" aria-live="polite"></span></label>
+            <button type="submit" class="button primary form-submit"><span data-copy="contact.previewLabel">پیش‌نمایش پیام</span><img src="assets/icons/arrow-left.svg" alt="" width="18" height="18"></button>
+          </form>
+          <div id="form-preview" tabindex="-1" hidden>
+            <h3 data-copy="ui.previewTitle">پیش‌نمایش پیام</h3><p id="preview-text" dir="auto"></p>
+            <div class="preview-actions">
+              <button id="copy-message" class="button primary" type="button"><span data-copy="contact.copyLabel">کپی پیام</span><img src="assets/icons/copy.svg" alt="" width="18" height="18"></button>
+              <button id="edit-message" class="button secondary" type="button"><span data-copy="contact.editLabel">ویرایش پیام</span></button>
+              <a id="open-email" class="button secondary" href="#contact" hidden data-copy="contact.openEmailLabel">باز کردن در برنامهٔ ایمیل</a>
+            </div>
+            <p id="copy-status" role="status" aria-live="polite"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <noscript><p class="container">برای نمایش نمونه‌کارها و استفاده از فرم، JavaScript مرورگر را فعال کنید.</p></noscript>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner"><a href="#home" class="back-top"><span data-copy="nav.backTop">بازگشت به بالا</span><img src="assets/icons/arrow-up.svg" alt="" width="16" height="16"></a><a href="#home" class="brand" dir="ltr" aria-label="صفحه اصلی"><span data-copy="site.brand">M</span><span class="brand-rule" aria-hidden="true"></span></a></div></footer>
+  <dialog id="image-dialog" aria-labelledby="lightbox-title">
+    <div class="lightbox-toolbar"><h3 id="lightbox-title"></h3><div class="zoom-controls"><button id="zoom-in" class="icon-button" type="button" aria-label="بزرگ‌نمایی"><img src="assets/icons/plus.svg" width="20" height="20" alt=""></button><button id="zoom-reset" class="zoom-reset" type="button" aria-label="اندازهٔ اصلی">۱۰۰٪</button><button id="zoom-out" class="icon-button" type="button" aria-label="کوچک‌نمایی"><img src="assets/icons/minus.svg" width="20" height="20" alt=""></button></div><button id="close-image" class="icon-button" type="button" aria-label="بستن تصویر"><img src="assets/icons/x.svg" width="24" height="24" alt=""></button></div>
+    <div id="image-scroller" tabindex="0" dir="ltr"><img id="lightbox-image" alt=""></div>
+  </dialog>
+</body>
+</html>
